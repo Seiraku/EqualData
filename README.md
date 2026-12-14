@@ -8,7 +8,11 @@ Como Ejecutar:
 -ahi se puede ver los datos o cargar un CSV
 
 -python -m venv .venv
+
 -.venv\Scripts\Activate.ps1
+
 -pip install streamlit
+
 -pip install -q -U google-genai
+
 -pip install -U scikit-learn
